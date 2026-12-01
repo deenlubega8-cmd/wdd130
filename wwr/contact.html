@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Whitewater Rafting Company</title>
+    <meta name="description" content="Get in touch with Whitewater Rafting Company. Find our address, phone number, email, map, contact form and team profiles.">
+
+    <link rel="stylesheet" href="styles/rafting.css">
+
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.jpg" alt="rafting site logo">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Contact Us</h1>
+        <section class="company-info">
+            <h2>Company Information</h2>
+            <p><strong>Address:</strong> 256 Blard Road, Deen City, ID 50051</p>
+            <p><strong>Phone:</strong> (256) 788087549</p>
+            <p><strong>Email:</strong> deen256@gmail.com</p>
+
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2880.0!2d-116.0!3d43.6!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDPCsDM2JzAwLjAiTiAxMTbCsDAwJzAwLjAiVw!5e0!3m2!1sen!2sus!4v1700000000000" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map showing our whitewater rafting base location">
+                </iframe>
+            </div>
+        </section>
+
+        <section class="employee-profiles">
+            <h2>Meet Our Team</h2>
+            <div class="team-grid">
+                <figure>
+                    <img src="images/thomas_harry.jpg" alt="Thomas Harry, Company Manager">
+                    <figcaption>Thomas Harry &mdash; Company Manager</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/zuen_deen.jpg" alt="Zuen Deen, Trip coordinator">
+                    <figcaption>Zuen Deen &mdash; Trip coordinator</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/tim_otis.jpg" alt="Tim Otis, Water Guide">
+                    <figcaption>Tim Otis &mdash; Water Guide</figcaption>
+                </figure>
+            </div>
+        </section>
+        <section class="contact-form-section">
+            <h2>Send us a message</h2>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <fieldset class="form-group">
+                    <legend>Purpose of Message:</legend>
+                    <label for="purpose-general">
+                        <input type="radio" id="purpose-general" name="purpose" value="general-inquiry" required>
+                        General Inquiry
+                    </label>
+                    <label for="purpose-reservation">
+                        <input type="radio" id="purpose-reservation" name="purpose" value="reservation-question">
+                        Reservation Question
+                    </label>
+                    <label for="purpose-suggestion">
+                        <input type="radio" id="purpose-suggestion" name="purpose" value="website-suggestion">
+                        Website Suggestion
+                    </label>
+
+                </fieldset>
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="newsletter">
+                        <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                        Please subscribe me to the monthly newsletter
+                    </label>
+                </div>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Whitewater Rafting Lubega Rodney</p>
+        <nav class="socialmedia">
+            <a href="https://instagram.com">
+                <img src="images/instagram.png" alt="Instagram">
+            </a>
+            <a href="https://youtube.com">
+                <img src="images/youtube.png" alt="Youtube">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="images/linkedin.png" alt="Linkedin">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
