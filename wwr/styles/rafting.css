@@ -23,7 +23,8 @@ body {
 header,
 main,
 footer {
-    width: 840px;
+    max-width: 840px;
+    width: 100%;
     margin: 0 auto;
 }
 
@@ -67,6 +68,10 @@ header nav a {
     text-decoration: none;
     color: var(--accent2-color);
     font-weight: 600;
+}
+
+header nav a:hover {
+    text-decoration: underline;
 }
 
 .history {
@@ -153,9 +158,29 @@ header nav a {
     width: 100%;
     padding: 16px;
     text-align: center;
-    opacity: 0.7;
+
     background-color: var(--accent1-color);
     color: #fff;
+}
+
+.cta-button {
+    position: absolute;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background-color: var(--primary-color);
+    color: #ffffff;
+
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 4px;
+    border: 2px solid var(--accent2-color);
+}
+
+.cta-button:hover {
+    background-color: var(--accent1-color);
 }
 
 .hero article {
@@ -167,12 +192,118 @@ header nav a {
     background-color: var(--accent2-color);
     color: var(--accent1-color);
     margin: 0;
+    overflow: hidden;
 }
 
 .hero article img {
     float: right;
     width: 125px;
     margin-left: 16px;
+    height: auto;
+}
+
+.offers {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin: 2rem 0;
+    padding: 0;
+}
+
+.offers figure {
+    margin: 0;
+    background-color: var(--accent2-color);
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid var(--primary-color);
+}
+
+.offers img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.offers figcaption {
+    padding: 0.85rem 1rem;
+    font-weight: 600;
+    text-align: center;
+    color: var(--accent1-color);
+}
+
+.offers figure p {
+    margin: 0;
+    padding: 0.25rem 1rem 1rem;
+    font-size: 0.95rem;
+    line-height: 1.45;
+    text-align: center;
+}
+
+/* Home Newsletter Form */
+.newsletter {
+    margin: 2rem 0;
+    padding: 0;
+}
+
+.newsletter fieldset {
+    border: 1px solid var(--primary-color);
+    border-radius: 6px;
+    padding: 1.25rem 1.5rem;
+    background-color: var(--accent2-color);
+    display: grid;
+    gap: 1rem;
+}
+
+.newsletter legend {
+    padding: 0 0.5rem;
+    font-family: var(--heading-font);
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.form-field label {
+    font-weight: 600;
+    color: var(--accent1-color);
+}
+
+.form-field input {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    color: var(--accent1-color);
+    background-color: #ffffff;
+    border: 1px solid var(--primary-color);
+    border-radius: 4px;
+}
+
+.form-field input:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 1px;
+}
+
+.newsletter button[type="submit"] {
+    justify-self: start;
+    padding: 0.7rem 1.5rem;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--accent2-color);
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.newsletter button[type="submit"]:hover {
+    background-color: var(--accent1-color);
 }
 
 footer {
